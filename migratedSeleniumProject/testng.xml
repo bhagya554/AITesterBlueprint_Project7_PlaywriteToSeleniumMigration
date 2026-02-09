@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-current.dtd">
+<suite name="Selenium Test Suite" verbose="2" parallel="tests" thread-count="3">
+    <parameter name="browserType" value="chrome" />
+    <parameter name="baseUrl" value="http://localhost:3000" />
+    
+    <!-- Smoke Tests -->
+    <test name="Smoke Tests" enabled="true">
+        <parameter name="environment" value="dev" />
+        <groups>
+            <run>
+                <include name="Smoke" />
+                <include name="P0" />
+            </run>
+        </groups>
+        <classes>
+            <class name="src.tests.LoginTests" />
+            <class name="src.tests.ProductTests" />
+        </classes>
+    </test>
+
+    <!-- Regression Tests -->
+    <test name="Regression Tests" enabled="true">
+        <parameter name="environment" value="staging" />
+        <groups>
+            <run>
+                <include name="Regression" />
+                <include name="P1" />
+            </run>
+        </groups>
+        <classes>
+            <class name="src.tests.LoginTests" />
+            <class name="src.tests.ProductTests" />
+            <class name="src.tests.CheckoutTests" />
+        </classes>
+    </test>
+
+    <!-- Chrome Browser -->
+    <test name="Chrome Tests" enabled="true">
+        <parameter name="browser" value="chrome" />
+        <classes>
+            <class name="src.tests.LoginTests" />
+            <class name="src.tests.ProductTests" />
+        </classes>
+    </test>
+
+    <!-- Firefox Browser -->
+    <test name="Firefox Tests" enabled="true">
+        <parameter name="browser" value="firefox" />
+        <classes>
+            <class name="src.tests.LoginTests" />
+            <class name="src.tests.ProductTests" />
+        </classes>
+    </test>
+
+    <!-- Edge Browser -->
+    <test name="Edge Tests" enabled="true">
+        <parameter name="browser" value="edge" />
+        <classes>
+            <class name="src.tests.LoginTests" />
+            <class name="src.tests.ProductTests" />
+        </classes>
+    </test>
+
+    <!-- Listeners for custom reporting -->
+    <listeners>
+        <listener class-name="src.utils.TestNGListener" />
+        <listener class-name="src.utils.AllureListener" />
+    </listeners>
+</suite>

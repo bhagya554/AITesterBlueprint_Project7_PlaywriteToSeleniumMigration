@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+dist/
+
+# Test Results
+test-results/
+allure-results/
+allure-report/
+tta-report/
+*.log
+
+# Environment
+*.env
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build artifacts
+*.js
+*.js.map
+*.d.ts
+!jest.config.js
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Package manager
+package-lock.json
+yarn.lock
+
+# Screenshots & Videos
+screenshots/
+videos/
+traces/
+
+# Cache
+.eslintcache
+.prettierignore

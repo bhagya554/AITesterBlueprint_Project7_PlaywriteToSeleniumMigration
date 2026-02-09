@@ -1,0 +1,49 @@
+{
+  "products": [
+    {
+      "id": "prod-001",
+      "name": "Wireless Laptop",
+      "price": "999.99",
+      "description": "High-performance wireless laptop",
+      "sizes": ["13inch", "15inch"],
+      "colors": ["Black", "Silver"]
+    },
+    {
+      "id": "prod-002",
+      "name": "USB-C Cable",
+      "price": "19.99",
+      "description": "Fast charging USB-C cable",
+      "colors": ["Black", "White"]
+    },
+    {
+      "id": "prod-003",
+      "name": "Wireless Mouse",
+      "price": "49.99",
+      "description": "Ergonomic wireless mouse",
+      "colors": ["Black", "Gray", "White"]
+    }
+  ],
+  "outOfStockProduct": {
+    "id": "prod-oos",
+    "name": "Out of Stock Item",
+    "price": "99.99",
+    "description": "This product is currently out of stock"
+  },
+  "promoCodes": [
+    {
+      "code": "SAVE10",
+      "discount": 10,
+      "expired": false
+    },
+    {
+      "code": "SAVE20",
+      "discount": 20,
+      "expired": false
+    },
+    {
+      "code": "OLDCODE",
+      "discount": 15,
+      "expired": true
+    }
+  ]
+}
